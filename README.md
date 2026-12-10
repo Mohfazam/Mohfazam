@@ -115,6 +115,7 @@
 <div align="center">
   <br/>
   <img src="https://komarev.com/ghpvc/?username=mohfazam&label=PROFILE+VIEWS&style=flat-square&color=blue" alt="Visitors" />
+  <img src="https://img.shields.io/badge/FAILURES-1177-DC2626?style=flat-square" alt="Failures" />
   <br/><br/>
   <sub>Build. Break. Learn. Repeat.</sub>
 </div>
