@@ -60,7 +60,8 @@
 <div align="center">
   <img src="https://img.shields.io/badge/3-First%20Place%20Wins-FFD700?style=for-the-badge" />
   <img src="https://img.shields.io/badge/1-Third%20Place%20Win-CD7F32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/4-Total%20Awards-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/1-Special%20Award-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/5-Total%20Awards-2563EB?style=for-the-badge" />
 </div>
  
 <br/>
