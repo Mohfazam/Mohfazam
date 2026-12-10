@@ -83,7 +83,7 @@
 </div>
  
 <br/>
- 
+ <div align="center">
 | Event                 | Result           |
 | --------------------- | ---------------- |
 | HackRevolution 2025   | 🥇 1st Place     |
@@ -91,6 +91,7 @@
 | GameTrade             | 🥇 1st Place |
 | Feuji GenAI Hackathon | 🥉 3rd Place     |
 | HackPrix Season 2 | 🏅 Github Best Project Award     |
+</div>
  
 ## 📊 GitHub Activity
  
