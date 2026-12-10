@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Sarwar%20Khan&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%7C%20LLMs%20%C2%B7%20Agents%20%C2%B7%20MCP%20%7C%20Backend%20%7C%20Full-Stack&descAlignY=60&descSize=15" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Sarwar&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%7C%20LLMs%20%C2%B7%20Agents%20%C2%B7%20MCP%20%7C%20Backend%20%7C%20Full-Stack&descAlignY=60&descSize=15" width="100%" />
 
   <p>
     <a href="https://github.com/Mohfazam"><img src="https://img.shields.io/badge/GitHub-Mohfazam-181717?style=for-the-badge&logo=github" /></a>
