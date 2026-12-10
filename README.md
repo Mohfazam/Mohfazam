@@ -95,8 +95,6 @@
 ## 📊 GitHub Activity
  
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohfazam&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohfazam&layout=compact&hide_border=true&theme=transparent" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=Mohfazam&theme=transparent&hide_border=true" />
 </div>
