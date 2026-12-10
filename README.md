@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Sarwar%20Khan&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Engineer%20%7C%20Backend%20%7C%20AI%20Products&descAlignY=60&descSize=16" width="100%" />
- 
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Sarwar%20Khan&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%7C%20LLMs%20%C2%B7%20Agents%20%C2%B7%20MCP%20%7C%20Backend%20%7C%20Full-Stack&descAlignY=60&descSize=15" width="100%" />
+
   <p>
     <a href="https://github.com/Mohfazam"><img src="https://img.shields.io/badge/GitHub-Mohfazam-181717?style=for-the-badge&logo=github" /></a>
     <a href="https://foolioo.app"><img src="https://img.shields.io/badge/Building-Foolioo-2563EB?style=for-the-badge" /></a>
-    <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI-7C3AED?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20Backend-7C3AED?style=for-the-badge" />
   </p>
- 
-  <h3>Building products. Solving backend problems. Shipping ideas.</h3>
-  <p>I'm a full-stack developer interested in backend engineering, distributed systems, and AI-powered products.</p>
+
+  <h3>AI Engineer · LLMs · AI Agents · MCP · Backend · Full-Stack</h3>
+  <p>I build LLM-powered products and autonomous AI agents, from agentic workflows and MCP integrations to the scalable backend systems that run them in production.</p>
 </div>
  
 ---
