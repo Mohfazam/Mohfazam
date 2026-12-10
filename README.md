@@ -14,9 +14,13 @@
 ---
  
 ## 🛠️ Tech I Work With
- 
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,nodejs,express,fastapi,postgres,mongodb,redis,prisma,docker,aws,git,tailwind,linux&perline=9" />
+  <img src="https://skillicons.dev/icons?i=ts,js,c,cpp,java,html,css,react,nextjs,tailwind,threejs,redux,d3,electron,nodejs,express,graphql,postgres,mongodb,redis,prisma,docker,aws,githubactions,nginx,vercel,linux,bash,git,github,postman&perline=8" />
+</p>
+
+<p align="center">
+  <sub><b>AI & LLMs:</b> LangChain · OpenAI API · Gemini API · Llama &nbsp;|&nbsp; <b>Also:</b> Zustand · TanStack · Framer Motion · Drizzle · NeonDB · Zod · JWT · Bcrypt · WebSockets · Webhooks · REST APIs</sub>
 </p>
  
 ## 🚀 Featured Work
