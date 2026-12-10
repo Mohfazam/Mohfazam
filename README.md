@@ -34,7 +34,7 @@
       <h3>BrainBolt</h3>
       <p>🧠 Interactive learning platform.</p>
       <p>Built for collaborative learning and used by participants during HackPrix Season 2.</p>
-      <p><b>Recognition:</b> GitHub Best Project.</p>
+      <p><b>Recognition:</b> GitHub Best Project Award in Hackprix Season 2.</p>
       <a href="https://github.com/Mohfazam">Explore projects ↗</a>
     </td>
   </tr>
