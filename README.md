@@ -83,15 +83,17 @@
 </div>
  
 <br/>
- <div align="center">
-| Event                 | Result           |
-| --------------------- | ---------------- |
-| HackRevolution 2025   | 🥇 1st Place     |
-| HackForge 2025        | 🥇 1st Place     |
-| GameTrade             | 🥇 1st Place |
-| Feuji GenAI Hackathon | 🥉 3rd Place     |
-| HackPrix Season 2 | 🏅 Github Best Project Award     |
-</div>
+
+<br/>
+
+<table align="center">
+  <tr><th>Event</th><th>Result</th></tr>
+  <tr><td>HackRevolution 2025</td><td>🥇 1st Place</td></tr>
+  <tr><td>HackForge 2025</td><td>🥇 1st Place</td></tr>
+  <tr><td>GameTrade</td><td>🥇 1st Place</td></tr>
+  <tr><td>Feuji GenAI Hackathon</td><td>🥉 3rd Place</td></tr>
+  <tr><td>HackPrix Season 2</td><td>🏅 GitHub Best Project Award</td></tr>
+</table>
  
 ## 📊 GitHub Activity
  
